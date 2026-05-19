@@ -7,25 +7,25 @@ const photos = Array.from({ length: totalPhotos }, (_, index) => {
 });
 
 const letter = [
-  "Canım kardeşim AHSEN,",
-  "Bugün sadece bir yaş daha büyüdüğün gün değil; bizim hayatımızda senin varlığını bir kez daha kutladığımız gün. Gülüşün eve ışık gibi doluyor, sesin en sıradan anı bile hatıraya çeviriyor.",
-  "Sen benim en güzel şanslarımdan birisin. Bazen söylemeyi unutuyor olabilirim ama seninle gurur duyuyorum. Kalbinin iyiliği, sabrın, neşen ve kendin olma cesaretin çok kıymetli.",
-  "Hayat sana nerede yeni bir kapı açarsa açsın, ben hep arkandayım. Yorulduğunda dayanacak bir omuz, sevindiğinde ilk paylaşacağın kişi, düştüğünde elini uzatacak kardeşin burada.",
-  "Yeni yaşın kalbin kadar güzel, hayallerin kadar büyük, gülüşün kadar aydınlık olsun. İyi ki doğdun, iyi ki benim kardeşimsin."
+  "Ahsenim,",
+  "Bugün sadece bir yaş daha büyüdüğün gün değil; senin bu hayatta olmana sevindiğim günlerden biri daha. Gülüşün evi resmen şarj ediyor, sesin en sıkıcı anı bile bir anıya çeviriyor.",
+  "Sen benim en şanslı yanlarımdan birisin. Yüzüne çok söylemiyorum biliyorum ama seninle cidden gurur duyuyorum. Kalbinin iyiliği, kafanın güzelliği, enerjin ve kendin gibi kalma cesaretin çok değerli.",
+  "Hayat seni nereye götürürse götürsün, ben hep arkandayım. Yorulduğunda yaslanacağın omuz, sevincini ilk paylaşacağın kişi, işler sarpa sardığında yanına koşacak abin burada.",
+  "Yeni yaşın kalbin kadar güzel, hayallerin kadar büyük, gülüşün kadar parlak olsun. İyi ki doğdun, iyi ki kardeşimsin."
 ];
 
 const wishes = [
-  "Gülüşün hiç eksilmesin.",
-  "Kalbin hep hak ettiği sevgiyi bulsun.",
-  "Her yeni gün sana güzel bir sebep getirsin.",
-  "Hayallerin cesaretinden küçük kalmasın."
+  "O gülüşün hiç sönmesin.",
+  "Hep hak ettiğin sevgiyle çevrili ol.",
+  "Her gün sana gülecek bir sebep çıksın.",
+  "Hayaller seni değil, sen hayalleri kovala."
 ];
 
 const memories = [
-  "Beraber gülmek en sevdiğim yer.",
-  "Sen varsın diye bazı günler daha kolay.",
-  "Bir fotoğraf, bin hatıra.",
-  "Aile dediğim şeyin en güzel parçalarından biri sensin."
+  "Seninle gülmek favori yerim.",
+  "Sen varsın diye bazı günler çok daha kolay.",
+  "Bir fotoğraf, bin anı.",
+  "Aile dediğim şeyin en güzel parçası sensin."
 ];
 
 document.querySelector("#app").innerHTML = `
@@ -45,11 +45,11 @@ document.querySelector("#app").innerHTML = `
 
     <section class="hero" id="hero">
       <div class="hero-copy">
-        <p class="date-mark">Bugün senin günün</p>
+        <p class="date-mark">Bugün tamamen sana ait</p>
         <h1>İyi ki doğdun AHSEN</h1>
-        <p class="hero-line">Sen benim en güzel şansımsın. Bu küçük sayfa, sana olan sevgimin minicik bir hatırası.</p>
+        <p class="hero-line">Sen benim en büyük şansımsın. Bu sayfa da o sevgiyi anlatmaya çalışan minik bir şey.</p>
         <div class="hero-actions">
-          <a class="primary-action" href="#letter">Kalbimden geçenler</a>
+          <a class="primary-action" href="#letter">Sana yazdıklarım</a>
           <button class="secondary-action" id="openGalleryButton" type="button">Fotoğraflar</button>
         </div>
       </div>
@@ -72,13 +72,13 @@ document.querySelector("#app").innerHTML = `
     </section>
 
     <section class="intro-note">
-      <p>Bu sayfada her fotoğrafın altında aynı cümle saklı: <strong>İyi ki varsın.</strong></p>
+      <p>Buradaki her fotoğrafın altında aslında aynı cümle yazıyor: <strong>İyi ki varsın.</strong></p>
     </section>
 
     <section class="letter-section" id="letter">
       <div class="section-heading">
-        <span>Bir kardeşten</span>
-        <h2>Sana yazmak istediğim birkaç şey var</h2>
+        <span>Abinden</span>
+        <h2>Sana söylemek istediğim birkaç şey var</h2>
       </div>
       <article class="letter-card">
         ${letter.map((paragraph) => `<p>${paragraph}</p>`).join("")}
@@ -109,8 +109,8 @@ document.querySelector("#app").innerHTML = `
 
     <section class="gallery-section" id="gallery">
       <div class="section-heading">
-        <span>Hatıralar</span>
-        <h2>Arkadaşlarınla paylaşabileceğin küçük bir albüm</h2>
+        <span>Anılar</span>
+        <h2>Arkadaşlarınla paylaşabileceğin minik bir albüm</h2>
       </div>
       <div class="gallery-grid">
         ${photos.map((src, index) => `
@@ -128,8 +128,8 @@ document.querySelector("#app").innerHTML = `
         <img src="${photos[28]}" alt="AHSEN albümünden güzel bir hatıra" loading="lazy" />
       </div>
       <div class="finale-copy">
-        <h2>İyi ki hayatımdasın.</h2>
-        <p>Bu sayfayı her açtığında, yanında olduğumu hatırla. Yeni yaşında kalbin ne istiyorsa, en güzeliyle sana gelsin.</p>
+        <h2>İyi ki varsın.</h2>
+        <p>Ne zaman bu sayfayı açsan, abinin yanında olduğunu hatırla. Yeni yaşında ne istiyorsan en güzel haliyle sana gelsin.</p>
         <button class="primary-action" id="finalShareButton" type="button">Bu hediyeyi paylaş</button>
       </div>
     </section>
@@ -193,7 +193,7 @@ const showToast = () => {
 const sharePage = async () => {
   const shareData = {
     title: "İyi ki doğdun AHSEN",
-    text: "AHSEN için hazırlanmış doğum günü sayfası.",
+    text: "Abimden bana özel bir doğum günü sayfası.",
     url: window.location.href
   };
 
