@@ -47,7 +47,7 @@ document.querySelector("#app").innerHTML = `
       <div class="hero-copy">
         <p class="date-mark">Bugün tamamen sana ait</p>
         <h1>İyi ki doğdun AHSEN</h1>
-        <p class="hero-line">Sen benim en büyük şansımsın. Bu sayfa da o sevgiyi anlatmaya çalışan minik bir şey.</p>
+        <p class="hero-line">Bu sayfa, sana olan sevgimi anlatmaya çalışan minik bir şey.</p>
         <div class="hero-actions">
           <a class="primary-action" href="#letter">Sana yazdıklarım</a>
           <button class="secondary-action" id="openGalleryButton" type="button">Fotoğraflar</button>
